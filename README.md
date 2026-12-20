@@ -21,10 +21,10 @@ notarized by Apple, and updates itself from here via Sparkle.
 Each download in the appcast is signed with an EdDSA key; the app verifies the
 signature against its embedded public key before installing.
 
-## Source & docs
+## Source
 
-Source code, the `sweep` CLI, and full documentation live in
-**[jjnicolas/sweep](https://github.com/jjnicolas/sweep)**.
+The source code is private. For issues, feedback, or feature requests,
+[open an issue here](https://github.com/jjnicolas/sweep-releases/issues).
 
 SweepBar is part of Julien Nicolas's apps & utilities — see them all at
 **[apps.tnfnet.org](https://apps.tnfnet.org)**.
