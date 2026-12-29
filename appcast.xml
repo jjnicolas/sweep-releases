@@ -3,6 +3,19 @@
     <channel>
         <title>SweepBar</title>
         <item>
+            <title>0.5.19</title>
+            <pubDate>Mon, 28 Dec 2026 20:30:08 -0800</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.5.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar-0.5.19.zip" length="2220562" type="application/octet-stream" sparkle:edSignature="/TmiaCmEWPmYRdTc0sLv6Mc9N6AJ5BiGb62jiFkDW2wos5N4rCLtpKwtUzG3U00Kcd2+9sn4Ah7PYeMtTk5PAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar25-24.delta" sparkle:deltaFrom="24" length="577186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tt4E3M+NxzWLWZ7jYTsXoF3s7qHs3Xhb5VMgekxax5ZjRR7msp7Mebjjtsf16k3QFj4IpHyN159OORZ8IiWxCA=="/>
+                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar25-23.delta" sparkle:deltaFrom="23" length="842382" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z/oH+u2qUjnMnF8+D4ZQOOk670w1bd6AxpxCeU0Z1v8Q8nW7Mft002y/vsnTeyp77PubY0NgOJbXLKxEDW2hCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar25-22.delta" sparkle:deltaFrom="22" length="843090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3GDE5ELj2aVwB/3+6F36yQ/uJK9n+9nlmoqMKaX8u66MlUi/TGc33eeTHg+I60UI35yqHHR34xBBDFCCTWgYDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5.18</title>
             <pubDate>Tue, 29 Sep 2026 16:55:10 -0700</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -28,21 +41,6 @@
                 <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar23-20.delta" sparkle:deltaFrom="20" length="191542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jh2NPJBYZcymRgGKHv8+ai7UwqzBARyP5DSC4nGImxfaVyI2qwm7w0xLkRWWwmA8n54QVio7eMfhfYTL33Z3CQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar23-19.delta" sparkle:deltaFrom="19" length="218802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U86mu+MVVwWrWJo2lzDrGFBGz/1lBLFbwjvtFehJHiMWgpQmc/ex7ELmFvp3fC9VylLJ5/d+/0G/Po1z/Lz+Dw=="/>
                 <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar23-18.delta" sparkle:deltaFrom="18" length="220394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PSqN6DIQ6MwDSfGW83/IXQzPKdtSXJXsAp7ZWgz/mNlehdO74gu7eO5BZyXZYBfbn0YviyHAlrbWuxKOdgKbBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.5.16</title>
-            <pubDate>Wed, 12 Aug 2026 19:35:53 -0700</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.5.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar-0.5.16.zip" length="2081488" type="application/octet-stream" sparkle:edSignature="KKLmbitCXwcBqEj/6ZIMI/PvxLbrTPKmi8tiaTLDDqEEq8DT5V38r2XdOdqwTBrHBSJqG5uqyXMGVIqWH/dVCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar22-21.delta" sparkle:deltaFrom="21" length="81154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="awsZGLVBHjxJ6mGKOfEgC1YjeezJJc4lrbOBXcq3no2SB8DEdyAajY/MnT8DwL8YDjw4/nEEvH8zeyxR5Rs7AA=="/>
-                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar22-20.delta" sparkle:deltaFrom="20" length="187002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zWdv10Q0vELOg+Aog7tceXKX6g66WlSeowc+P0G/h4zT6sDFvn8oP5aDsACnEn7tXBUfB9ThdAJ+5HWWkl3+DQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar22-19.delta" sparkle:deltaFrom="19" length="213950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1rFogTq87aiBjnR2f+JCrOfUnVpn2890gVIi+Vu+ETniJhFT89CYwufPOSEV+d6xse4moJ5ypyn4tmZ49kFYDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar22-18.delta" sparkle:deltaFrom="18" length="219146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qc3l0lJu9EvFyl+rP5qjHLKBw9360tVDGAUjQkFtlyL8i7NOcOYz2ZNJ/etr3PpIQduyS4GKNfNxqiomIWXADQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/jjnicolas/sweep-releases/main/SweepBar22-17.delta" sparkle:deltaFrom="17" length="227162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="J4rIRjS5ZI+vScFBc9tmTtCFuN5uoVVIIdNEH4dR/LXVkl+XdC4EnbuVNhgbWvddqyH6IKSWPJ8+E0pCsJCtDg=="/>
             </sparkle:deltas>
         </item>
     </channel>
